@@ -1,0 +1,9 @@
+id,name,category,weight_kg,value_inr
+PKG-01,Life-Saving Vaccines,Medical Priority,80,24000
+PKG-02,Perishable Produce,Perishable Goods,140,18000
+PKG-03,Semiconductor Parts,Tech Components,60,32000
+PKG-04,Defense Relays,Defense Cargo,110,38000
+PKG-05,E-Commerce Air Cargo,Express Delivery,220,26000
+PKG-06,Security Documents,Classified Vault,40,15000
+PKG-07,Specialty Garments,Commercial Cargo,180,16000
+PKG-08,Cryogenic Samples,Cold Chain Bio,50,30000

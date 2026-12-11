@@ -1,0 +1,601 @@
+{
+  "metadata": {
+    "phase": 4,
+    "title": "Phase 4 Dataset: Algorithmic Optimization & Decision Suite (CLO2)",
+    "stationsCount": 15,
+    "corridorsCount": 20,
+    "cargoCount": 8,
+    "totalCoachSeats": 24
+  },
+  "stations": {
+    "NDLS": {
+      "code": "NDLS",
+      "name": "New Delhi",
+      "city": "New Delhi",
+      "zone": "Northern Railway",
+      "platforms": 16
+    },
+    "CNB": {
+      "code": "CNB",
+      "name": "Kanpur Central",
+      "city": "Kanpur",
+      "zone": "North Central Railway",
+      "platforms": 10
+    },
+    "PRYJ": {
+      "code": "PRYJ",
+      "name": "Prayagraj Junction",
+      "city": "Prayagraj",
+      "zone": "North Central Railway",
+      "platforms": 10
+    },
+    "DDU": {
+      "code": "DDU",
+      "name": "Pt. Deen Dayal Upadhyaya",
+      "city": "Mughalsarai",
+      "zone": "East Central Railway",
+      "platforms": 8
+    },
+    "PNBE": {
+      "code": "PNBE",
+      "name": "Patna Junction",
+      "city": "Patna",
+      "zone": "East Central Railway",
+      "platforms": 10
+    },
+    "SDAH": {
+      "code": "SDAH",
+      "name": "Sealdah",
+      "city": "Kolkata",
+      "zone": "Eastern Railway",
+      "platforms": 21
+    },
+    "AGC": {
+      "code": "AGC",
+      "name": "Agra Cantt",
+      "city": "Agra",
+      "zone": "North Central Railway",
+      "platforms": 6
+    },
+    "GWL": {
+      "code": "GWL",
+      "name": "Gwalior Junction",
+      "city": "Gwalior",
+      "zone": "North Central Railway",
+      "platforms": 5
+    },
+    "BPL": {
+      "code": "BPL",
+      "name": "Bhopal Junction",
+      "city": "Bhopal",
+      "zone": "West Central Railway",
+      "platforms": 6
+    },
+    "NGP": {
+      "code": "NGP",
+      "name": "Nagpur Junction",
+      "city": "Nagpur",
+      "zone": "Central Railway",
+      "platforms": 8
+    },
+    "MAS": {
+      "code": "MAS",
+      "name": "Chennai Central",
+      "city": "Chennai",
+      "zone": "Southern Railway",
+      "platforms": 15
+    },
+    "SBC": {
+      "code": "SBC",
+      "name": "KSR Bengaluru",
+      "city": "Bengaluru",
+      "zone": "South Western Railway",
+      "platforms": 10
+    },
+    "TVC": {
+      "code": "TVC",
+      "name": "Thiruvananthapuram Central",
+      "city": "Thiruvananthapuram",
+      "zone": "Southern Railway",
+      "platforms": 5
+    },
+    "BRC": {
+      "code": "BRC",
+      "name": "Vadodara Junction",
+      "city": "Vadodara",
+      "zone": "Western Railway",
+      "platforms": 7
+    },
+    "BCT": {
+      "code": "BCT",
+      "name": "Mumbai Central",
+      "city": "Mumbai",
+      "zone": "Western Railway",
+      "platforms": 5
+    }
+  },
+  "networkEdges": [
+    {
+      "from": "NDLS",
+      "to": "CNB",
+      "distance": 440.0,
+      "fare": 550.0,
+      "hours": 5.0
+    },
+    {
+      "from": "CNB",
+      "to": "PRYJ",
+      "distance": 195.0,
+      "fare": 280.0,
+      "hours": 2.5
+    },
+    {
+      "from": "PRYJ",
+      "to": "DDU",
+      "distance": 150.0,
+      "fare": 220.0,
+      "hours": 2.0
+    },
+    {
+      "from": "DDU",
+      "to": "PNBE",
+      "distance": 210.0,
+      "fare": 310.0,
+      "hours": 3.0
+    },
+    {
+      "from": "PNBE",
+      "to": "SDAH",
+      "distance": 540.0,
+      "fare": 720.0,
+      "hours": 8.0
+    },
+    {
+      "from": "NDLS",
+      "to": "AGC",
+      "distance": 195.0,
+      "fare": 250.0,
+      "hours": 2.0
+    },
+    {
+      "from": "AGC",
+      "to": "GWL",
+      "distance": 118.0,
+      "fare": 160.0,
+      "hours": 1.5
+    },
+    {
+      "from": "GWL",
+      "to": "BPL",
+      "distance": 398.0,
+      "fare": 480.0,
+      "hours": 5.5
+    },
+    {
+      "from": "BPL",
+      "to": "NGP",
+      "distance": 390.0,
+      "fare": 450.0,
+      "hours": 6.0
+    },
+    {
+      "from": "NGP",
+      "to": "MAS",
+      "distance": 1090.0,
+      "fare": 1350.0,
+      "hours": 17.0
+    },
+    {
+      "from": "MAS",
+      "to": "SBC",
+      "distance": 360.0,
+      "fare": 550.0,
+      "hours": 5.0
+    },
+    {
+      "from": "MAS",
+      "to": "TVC",
+      "distance": 890.0,
+      "fare": 1150.0,
+      "hours": 14.0
+    },
+    {
+      "from": "SBC",
+      "to": "TVC",
+      "distance": 730.0,
+      "fare": 950.0,
+      "hours": 12.0
+    },
+    {
+      "from": "NDLS",
+      "to": "BRC",
+      "distance": 990.0,
+      "fare": 1280.0,
+      "hours": 12.0
+    },
+    {
+      "from": "BRC",
+      "to": "BCT",
+      "distance": 392.0,
+      "fare": 520.0,
+      "hours": 5.0
+    },
+    {
+      "from": "BPL",
+      "to": "BRC",
+      "distance": 520.0,
+      "fare": 680.0,
+      "hours": 7.5
+    },
+    {
+      "from": "CNB",
+      "to": "BPL",
+      "distance": 510.0,
+      "fare": 640.0,
+      "hours": 8.0
+    },
+    {
+      "from": "NGP",
+      "to": "BCT",
+      "distance": 840.0,
+      "fare": 1080.0,
+      "hours": 13.0
+    },
+    {
+      "from": "DDU",
+      "to": "SDAH",
+      "distance": 680.0,
+      "fare": 890.0,
+      "hours": 10.0
+    },
+    {
+      "from": "NDLS",
+      "to": "BPL",
+      "distance": 705.0,
+      "fare": 920.0,
+      "hours": 8.5
+    }
+  ],
+  "cargoConsignments": [
+    {
+      "id": "PKG-01",
+      "name": "Life-Saving Vaccines",
+      "category": "Medical Priority",
+      "weight": 80,
+      "value": 24000
+    },
+    {
+      "id": "PKG-02",
+      "name": "Perishable Produce",
+      "category": "Perishable Goods",
+      "weight": 140,
+      "value": 18000
+    },
+    {
+      "id": "PKG-03",
+      "name": "Semiconductor Parts",
+      "category": "Tech Components",
+      "weight": 60,
+      "value": 32000
+    },
+    {
+      "id": "PKG-04",
+      "name": "Defense Relays",
+      "category": "Defense Cargo",
+      "weight": 110,
+      "value": 38000
+    },
+    {
+      "id": "PKG-05",
+      "name": "E-Commerce Air Cargo",
+      "category": "Express Delivery",
+      "weight": 220,
+      "value": 26000
+    },
+    {
+      "id": "PKG-06",
+      "name": "Security Documents",
+      "category": "Classified Vault",
+      "weight": 40,
+      "value": 15000
+    },
+    {
+      "id": "PKG-07",
+      "name": "Specialty Garments",
+      "category": "Commercial Cargo",
+      "weight": 180,
+      "value": 16000
+    },
+    {
+      "id": "PKG-08",
+      "name": "Cryogenic Samples",
+      "category": "Cold Chain Bio",
+      "weight": 50,
+      "value": 30000
+    }
+  ],
+  "presetGroups": {
+    "family_senior": [
+      {
+        "id": "P1",
+        "name": "Ramesh (Grandfather)",
+        "age": 68,
+        "pref": "LB"
+      },
+      {
+        "id": "P2",
+        "name": "Kavita (Grandmother)",
+        "age": 65,
+        "pref": "LB"
+      },
+      {
+        "id": "P3",
+        "name": "Vikas (Father)",
+        "age": 42,
+        "pref": "ANY"
+      },
+      {
+        "id": "P4",
+        "name": "Ananya (Child)",
+        "age": 9,
+        "pref": "ANY"
+      }
+    ],
+    "business_delegation": [
+      {
+        "id": "B1",
+        "name": "Arjun Mehta (Director)",
+        "age": 45,
+        "pref": "LB"
+      },
+      {
+        "id": "B2",
+        "name": "Siddharth Rao (VP)",
+        "age": 41,
+        "pref": "UB"
+      },
+      {
+        "id": "B3",
+        "name": "Rohit Verma (Architect)",
+        "age": 35,
+        "pref": "MB"
+      }
+    ],
+    "tourist_couple": [
+      {
+        "id": "T1",
+        "name": "Aakash Gupta",
+        "age": 29,
+        "pref": "LB"
+      },
+      {
+        "id": "T2",
+        "name": "Pooja Gupta",
+        "age": 27,
+        "pref": "UB"
+      }
+    ]
+  },
+  "presetOccupiedSeats": {
+    "12001": [
+      1,
+      2,
+      5,
+      6,
+      13,
+      14
+    ],
+    "12007": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "12259": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "12424": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "12431": [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21
+    ],
+    "12608": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      15,
+      16
+    ],
+    "12626": [
+      3,
+      4,
+      11,
+      12,
+      19,
+      20
+    ],
+    "12951": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ]
+  },
+  "totalCoachSeats": 24,
+  "coachSeatMetadata": [
+    {
+      "seatNumber": 1,
+      "berthType": "LB",
+      "bay": 1,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 2,
+      "berthType": "MB",
+      "bay": 1,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 3,
+      "berthType": "UB",
+      "bay": 1,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 4,
+      "berthType": "LB",
+      "bay": 1,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 5,
+      "berthType": "MB",
+      "bay": 1,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 6,
+      "berthType": "UB",
+      "bay": 1,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 7,
+      "berthType": "SL",
+      "bay": 1,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 8,
+      "berthType": "SU",
+      "bay": 1,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 9,
+      "berthType": "LB",
+      "bay": 2,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 10,
+      "berthType": "MB",
+      "bay": 2,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 11,
+      "berthType": "UB",
+      "bay": 2,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 12,
+      "berthType": "LB",
+      "bay": 2,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 13,
+      "berthType": "MB",
+      "bay": 2,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 14,
+      "berthType": "UB",
+      "bay": 2,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 15,
+      "berthType": "SL",
+      "bay": 2,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 16,
+      "berthType": "SU",
+      "bay": 2,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 17,
+      "berthType": "LB",
+      "bay": 3,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 18,
+      "berthType": "MB",
+      "bay": 3,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 19,
+      "berthType": "UB",
+      "bay": 3,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 20,
+      "berthType": "LB",
+      "bay": 3,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 21,
+      "berthType": "MB",
+      "bay": 3,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 22,
+      "berthType": "UB",
+      "bay": 3,
+      "isLowerBerth": false
+    },
+    {
+      "seatNumber": 23,
+      "berthType": "SL",
+      "bay": 3,
+      "isLowerBerth": true
+    },
+    {
+      "seatNumber": 24,
+      "berthType": "SU",
+      "bay": 3,
+      "isLowerBerth": false
+    }
+  ]
+}

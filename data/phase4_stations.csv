@@ -1,0 +1,16 @@
+code,name,city,zone,platforms
+NDLS,New Delhi,New Delhi,Northern Railway,16
+CNB,Kanpur Central,Kanpur,North Central Railway,10
+PRYJ,Prayagraj Junction,Prayagraj,North Central Railway,10
+DDU,Pt. Deen Dayal Upadhyaya,Mughalsarai,East Central Railway,8
+PNBE,Patna Junction,Patna,East Central Railway,10
+SDAH,Sealdah,Kolkata,Eastern Railway,21
+AGC,Agra Cantt,Agra,North Central Railway,6
+GWL,Gwalior Junction,Gwalior,North Central Railway,5
+BPL,Bhopal Junction,Bhopal,West Central Railway,6
+NGP,Nagpur Junction,Nagpur,Central Railway,8
+MAS,Chennai Central,Chennai,Southern Railway,15
+SBC,KSR Bengaluru,Bengaluru,South Western Railway,10
+TVC,Thiruvananthapuram Central,Thiruvananthapuram,Southern Railway,5
+BRC,Vadodara Junction,Vadodara,Western Railway,7
+BCT,Mumbai Central,Mumbai,Western Railway,5

@@ -1,0 +1,418 @@
+{
+  "metadata": {
+    "phase": 3,
+    "title": "Phase 3 Dataset (8 Trains Edition)",
+    "trainCount": 8,
+    "priorityQueueCount": 10,
+    "generatedAt": "2026-10-13 09:46:48"
+  },
+  "kpiReference": {
+    "totalTrains": 8,
+    "totalDistance": 10742.0,
+    "avgFare": 1756.25,
+    "minFare": 550.0,
+    "maxFare": 3400.0,
+    "medianFare": 1500.0,
+    "totalCapacity": 428,
+    "totalAvailable": 197,
+    "totalBooked": 231,
+    "occupancyRate": 54.0,
+    "priorityQueueSize": 10
+  },
+  "trains": [
+    {
+      "number": 12001,
+      "name": "Shatabdi Express",
+      "source": "New Delhi",
+      "destination": "Bhopal",
+      "departure": "06:00",
+      "arrival": "14:00",
+      "baseFare": 1250.0,
+      "totalSeats": 50,
+      "availableSeats": 42,
+      "distance": 705.0
+    },
+    {
+      "number": 12007,
+      "name": "Gatimaan Express",
+      "source": "Hazrat Nizamuddin",
+      "destination": "Agra Cantt",
+      "departure": "08:10",
+      "arrival": "09:50",
+      "baseFare": 750.0,
+      "totalSeats": 40,
+      "availableSeats": 35,
+      "distance": 188.0
+    },
+    {
+      "number": 12259,
+      "name": "Garib Rath Express",
+      "source": "Sealdah",
+      "destination": "New Delhi",
+      "departure": "20:00",
+      "arrival": "12:30",
+      "baseFare": 850.0,
+      "totalSeats": 60,
+      "availableSeats": 15,
+      "distance": 1450.0
+    },
+    {
+      "number": 12424,
+      "name": "Vande Bharat Express",
+      "source": "New Delhi",
+      "destination": "Varanasi",
+      "departure": "06:00",
+      "arrival": "14:00",
+      "baseFare": 1750.0,
+      "totalSeats": 45,
+      "availableSeats": 0,
+      "distance": 757.0
+    },
+    {
+      "number": 12431,
+      "name": "Rajdhani Express",
+      "source": "Thiruvananthapuram",
+      "destination": "Hazrat Nizamuddin",
+      "departure": "19:15",
+      "arrival": "12:35",
+      "baseFare": 3400.0,
+      "totalSeats": 60,
+      "availableSeats": 50,
+      "distance": 2848.0
+    },
+    {
+      "number": 12608,
+      "name": "Brindavan Express",
+      "source": "Chennai",
+      "destination": "Bengaluru",
+      "departure": "07:15",
+      "arrival": "13:00",
+      "baseFare": 550.0,
+      "totalSeats": 48,
+      "availableSeats": 10,
+      "distance": 360.0
+    },
+    {
+      "number": 12626,
+      "name": "Kerala Express",
+      "source": "New Delhi",
+      "destination": "Thiruvananthapuram",
+      "departure": "11:25",
+      "arrival": "05:30",
+      "baseFare": 3100.0,
+      "totalSeats": 65,
+      "availableSeats": 40,
+      "distance": 3050.0
+    },
+    {
+      "number": 12951,
+      "name": "Mumbai Rajdhani",
+      "source": "Mumbai Central",
+      "destination": "New Delhi",
+      "departure": "17:00",
+      "arrival": "08:32",
+      "baseFare": 2400.0,
+      "totalSeats": 60,
+      "availableSeats": 5,
+      "distance": 1384.0
+    }
+  ],
+  "priorityWaitlist": [
+    {
+      "id": "P3-WL101",
+      "name": "Dr. Aarav Mehta",
+      "age": 48,
+      "priority": 1,
+      "category": "VIP / Emergency / Medical",
+      "trainNumber": 12001,
+      "source": "New Delhi",
+      "destination": "Bhopal",
+      "bookedAt": 1700000100.0,
+      "reason": "Cardiac surgeon on emergency organ transplant transit"
+    },
+    {
+      "id": "P3-WL102",
+      "name": "Hon. Justice S. S. Verma",
+      "age": 62,
+      "priority": 1,
+      "category": "VIP / Emergency / Medical",
+      "trainNumber": 12951,
+      "source": "Mumbai Central",
+      "destination": "New Delhi",
+      "bookedAt": 1700000150.0,
+      "reason": "Supreme Court Constitutional Bench urgent protocol"
+    },
+    {
+      "id": "P3-WL201",
+      "name": "Smt. Kamala Devi",
+      "age": 82,
+      "priority": 2,
+      "category": "Senior Citizen / Divyangjan",
+      "trainNumber": 12626,
+      "source": "New Delhi",
+      "destination": "Thiruvananthapuram",
+      "bookedAt": 1700000200.0,
+      "reason": "Senior citizen octogenarian wheelchair assistance"
+    },
+    {
+      "id": "P3-WL202",
+      "name": "Sh. R. Narayanan",
+      "age": 79,
+      "priority": 2,
+      "category": "Senior Citizen / Divyangjan",
+      "trainNumber": 12608,
+      "source": "Chennai",
+      "destination": "Bengaluru",
+      "bookedAt": 1700000250.0,
+      "reason": "Elderly heart patient traveling for medical consultation"
+    },
+    {
+      "id": "P3-WL301",
+      "name": "Major Vikram Rathore",
+      "age": 36,
+      "priority": 3,
+      "category": "Defense Personnel",
+      "trainNumber": 12431,
+      "source": "Thiruvananthapuram",
+      "destination": "Hazrat Nizamuddin",
+      "bookedAt": 1700000300.0,
+      "reason": "Indian Army operational deployment assignment"
+    },
+    {
+      "id": "P3-WL302",
+      "name": "Wing Commander Ananya Singh",
+      "age": 39,
+      "priority": 3,
+      "category": "Defense Personnel",
+      "trainNumber": 12951,
+      "source": "Mumbai Central",
+      "destination": "New Delhi",
+      "bookedAt": 1700000350.0,
+      "reason": "Indian Air Force Western Command official transit"
+    },
+    {
+      "id": "P3-WL401",
+      "name": "Siddharth Mehra",
+      "age": 29,
+      "priority": 4,
+      "category": "Tatkal / Premium",
+      "trainNumber": 12007,
+      "source": "Hazrat Nizamuddin",
+      "destination": "Agra Cantt",
+      "bookedAt": 1700000400.0,
+      "reason": "Urgent business corporate closing hearing"
+    },
+    {
+      "id": "P3-WL402",
+      "name": "Pooja Agarwal",
+      "age": 24,
+      "priority": 4,
+      "category": "Tatkal / Premium",
+      "trainNumber": 12424,
+      "source": "New Delhi",
+      "destination": "Varanasi",
+      "bookedAt": 1700000450.0,
+      "reason": "Civil Services Prelims Examination reporting"
+    },
+    {
+      "id": "P3-WL501",
+      "name": "Amit Sharma",
+      "age": 26,
+      "priority": 5,
+      "category": "General Public",
+      "trainNumber": 12001,
+      "source": "New Delhi",
+      "destination": "Bhopal",
+      "bookedAt": 1700000500.0,
+      "reason": "Standard passenger booking for family event"
+    },
+    {
+      "id": "P3-WL502",
+      "name": "Neha Das",
+      "age": 23,
+      "priority": 5,
+      "category": "General Public",
+      "trainNumber": 12259,
+      "source": "Sealdah",
+      "destination": "New Delhi",
+      "bookedAt": 1700000550.0,
+      "reason": "University semester break commuter"
+    }
+  ],
+  "dashboardPresets": {
+    "all": {
+      "label": "All Fleet (8 Trains)",
+      "description": "Complete active 8-train fleet across India",
+      "filters": {
+        "query": "",
+        "source": "ALL",
+        "destination": "ALL",
+        "category": "ALL",
+        "minFare": 0.0,
+        "maxFare": 100000.0,
+        "minDistance": 0.0,
+        "maxDistance": 100000.0,
+        "availability": "ALL",
+        "sortBy": "number"
+      }
+    },
+    "premium": {
+      "label": "Premium & High Speed",
+      "description": "Vande Bharat, Rajdhani, Shatabdi and Gatimaan",
+      "filters": {
+        "query": "",
+        "source": "ALL",
+        "destination": "ALL",
+        "category": "ALL",
+        "minFare": 1500.0,
+        "maxFare": 4000.0,
+        "minDistance": 0.0,
+        "maxDistance": 100000.0,
+        "availability": "ALL",
+        "sortBy": "fare_desc"
+      }
+    },
+    "budget": {
+      "label": "Budget Friendly (< Rs.1500)",
+      "description": "Economical routes (Brindavan, Gatimaan, Garib Rath, Shatabdi)",
+      "filters": {
+        "query": "",
+        "source": "ALL",
+        "destination": "ALL",
+        "category": "ALL",
+        "minFare": 0.0,
+        "maxFare": 1500.0,
+        "minDistance": 0.0,
+        "maxDistance": 100000.0,
+        "availability": "ALL",
+        "sortBy": "rate_per_km"
+      }
+    },
+    "long_haul": {
+      "label": "Long Haul (> 1000 km)",
+      "description": "Cross-country routes (Kerala, Rajdhani, Garib Rath, Mumbai Rajdhani)",
+      "filters": {
+        "query": "",
+        "source": "ALL",
+        "destination": "ALL",
+        "category": "ALL",
+        "minFare": 0.0,
+        "maxFare": 100000.0,
+        "minDistance": 1000.0,
+        "maxDistance": 100000.0,
+        "availability": "ALL",
+        "sortBy": "distance"
+      }
+    },
+    "high_occupancy": {
+      "label": "High Occupancy (> 75%)",
+      "description": "High demand routes (Vande Bharat 100%, Mumbai Rajdhani 91.7%, Brindavan 79.2%, Garib Rath 75%)",
+      "filters": {
+        "query": "",
+        "source": "ALL",
+        "destination": "ALL",
+        "category": "ALL",
+        "minFare": 0.0,
+        "maxFare": 100000.0,
+        "minDistance": 0.0,
+        "maxDistance": 100000.0,
+        "availability": "LIMITED",
+        "sortBy": "occupancy"
+      }
+    }
+  },
+  "conceptScenarios": {
+    "mergeSortKeys": [
+      {
+        "field": "number",
+        "label": "Train Number (#12001 -> #12951)",
+        "ascending": true
+      },
+      {
+        "field": "name",
+        "label": "Alphabetical Train Name (A -> Z)",
+        "ascending": true
+      },
+      {
+        "field": "baseFare",
+        "label": "Base Fare (Rs.550 -> Rs.3400)",
+        "ascending": true
+      },
+      {
+        "field": "distance",
+        "label": "Route Distance (188km -> 3050km)",
+        "ascending": true
+      },
+      {
+        "field": "occupancy",
+        "label": "Seat Occupancy % (Highest -> Lowest)",
+        "ascending": false
+      }
+    ],
+    "binarySearchNumberCases": [
+      {
+        "caseType": "BEST_CASE",
+        "targetNumber": 12424,
+        "expectedSteps": 1,
+        "notes": "Index [3] checked first"
+      },
+      {
+        "caseType": "LEFT_HALF",
+        "targetNumber": 12001,
+        "expectedSteps": 3,
+        "notes": "Index [0] found in 3 steps"
+      },
+      {
+        "caseType": "RIGHT_HALF",
+        "targetNumber": 12951,
+        "expectedSteps": 3,
+        "notes": "Index [7] found in 3 steps"
+      },
+      {
+        "caseType": "NOT_FOUND",
+        "targetNumber": 99999,
+        "expectedSteps": 4,
+        "notes": "Terminates gracefully in 4 steps"
+      }
+    ],
+    "binarySearchNameCases": [
+      {
+        "caseType": "LETTER_B",
+        "targetName": "Brindavan Express",
+        "expectedResult": 12608
+      },
+      {
+        "caseType": "LETTER_K",
+        "targetName": "Kerala Express",
+        "expectedResult": 12626
+      },
+      {
+        "caseType": "LETTER_R",
+        "targetName": "Rajdhani Express",
+        "expectedResult": 12431
+      },
+      {
+        "caseType": "LETTER_V",
+        "targetName": "Vande Bharat Express",
+        "expectedResult": 12424
+      },
+      {
+        "caseType": "NOT_FOUND",
+        "targetName": "Bullet Express",
+        "expectedResult": null
+      }
+    ],
+    "priorityDispatchOrder": [
+      "P3-WL101",
+      "P3-WL102",
+      "P3-WL201",
+      "P3-WL202",
+      "P3-WL301",
+      "P3-WL302",
+      "P3-WL401",
+      "P3-WL402",
+      "P3-WL501",
+      "P3-WL502"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+number,name,category,source,destination,departure,arrival,base_fare,total_seats,available_seats,booked_seats,occupancy_rate_pct,distance_km,rate_per_km
+12001,Shatabdi Express,Shatabdi Express,New Delhi,Bhopal,06:00,14:00,1250.0,50,42,8,16.0,705.0,1.77
+12007,Gatimaan Express,Gatimaan Superfast,Hazrat Nizamuddin,Agra Cantt,08:10,09:50,750.0,40,35,5,12.5,188.0,3.99
+12259,Garib Rath Express,Garib Rath Express,Sealdah,New Delhi,20:00,12:30,850.0,60,15,45,75.0,1450.0,0.59
+12424,Vande Bharat Express,Vande Bharat Express,New Delhi,Varanasi,06:00,14:00,1750.0,45,0,45,100.0,757.0,2.31
+12431,Rajdhani Express,Rajdhani Express,Thiruvananthapuram,Hazrat Nizamuddin,19:15,12:35,3400.0,60,50,10,16.7,2848.0,1.19
+12608,Brindavan Express,Express Superfast,Chennai,Bengaluru,07:15,13:00,550.0,48,10,38,79.2,360.0,1.53
+12626,Kerala Express,Express Superfast,New Delhi,Thiruvananthapuram,11:25,05:30,3100.0,65,40,25,38.5,3050.0,1.02
+12951,Mumbai Rajdhani,Rajdhani Express,Mumbai Central,New Delhi,17:00,08:32,2400.0,60,5,55,91.7,1384.0,1.73
